@@ -1,1 +1,1 @@
-print("Git is tracking this file!")
+print("Git tracks code changes!")
